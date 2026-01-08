@@ -1,0 +1,24 @@
+{
+  "name": "otimizando-o-tempo-de-resposta-da-sua-api-com-redis",
+  "version": "1.0.0",
+  "description": "Otimizando o Tempo de Resposta da sua Api com Redis. Assunto abordado pelo meu professor Jonas Fortes",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FrankFeitosa/Otimizando-o-Tempo-de-Resposta-da-sua-Api-com-Redis.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/FrankFeitosa/Otimizando-o-Tempo-de-Resposta-da-sua-Api-com-Redis/issues"
+  },
+  "homepage": "https://github.com/FrankFeitosa/Otimizando-o-Tempo-de-Resposta-da-sua-Api-com-Redis#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "redis": "^5.10.0"
+  }
+}
